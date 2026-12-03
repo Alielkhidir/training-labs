@@ -1,4 +1,4 @@
-<a href="https://github.com/Alielkhidir/SOC-Labs"><img src="../badges/back-to-soc-labs.png" alt="Back to SOC Labs" height="30"></a>
+[← Back](https://github.com/Alielkhidir/training-labs)
 
 # Network Design & Firewall Security Lab
 
