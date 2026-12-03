@@ -12,7 +12,7 @@
 
 Hands-on cybersecurity labs, investigation notes, incident reports, and detection rule templates, written while I build my skills in Security Operations, threat detection, and incident response.
 
-Each lab has its own folder and README. Everything here uses lab environments or public information only, never real or sensitive data. I add new labs as I finish them, so this index keeps growing.
+Each lab has its own folder and README. Everything here uses lab environments or public information only, never real or sensitive data. I add new labs as I finish them, so this index keeps growing. My self-built [Home Lab](https://github.com/Alielkhidir/home-lab) is in its own repository.
 
 ## Lab Index
 
@@ -20,16 +20,16 @@ Each lab has its own folder and README. Everything here uses lab environments or
 
 | # | Lab | What it covers |
 |---|---|---|
-| 1 | [Windows & Linux Admin Labs](https://github.com/Alielkhidir/SOC-Labs/tree/main/cybersecurity-windows-linux-admin-labs) | User management, Defender, firewall, apt updates |
-| 2 | [Network Design & Firewall Security](https://github.com/Alielkhidir/SOC-Labs/tree/main/network-design-and-firewall-security-lab) | Subnetting, Wireshark, firewall rules |
-| 3 | [Pentest Planning & Encryption](https://github.com/Alielkhidir/SOC-Labs/tree/main/pentest-planning-and-encryption-lab) | CVE research, Google dorking, AES-256 |
+| 1 | [Windows & Linux Admin Labs](https://github.com/Alielkhidir/training-labs/tree/main/cybersecurity-windows-linux-admin-labs) | User management, Defender, firewall, apt updates |
+| 2 | [Network Design & Firewall Security](https://github.com/Alielkhidir/training-labs/tree/main/network-design-and-firewall-security-lab) | Subnetting, Wireshark, firewall rules |
+| 3 | [Pentest Planning & Encryption](https://github.com/Alielkhidir/training-labs/tree/main/pentest-planning-and-encryption-lab) | CVE research, Google dorking, AES-256 |
 
 ### Incident Response
 
 | # | Lab | What it covers |
 |---|---|---|
-| 4 | [Incident Response & Forensics Plan](https://github.com/Alielkhidir/SOC-Labs/tree/main/incident-response-and-forensics-plan) | NIST IR lifecycle, evidence handling |
-| 5 | [Equifax Breach Case Study](https://github.com/Alielkhidir/SOC-Labs/tree/main/equifax-data-breach-case-study) | Root cause analysis, lessons learned |
+| 4 | [Incident Response & Forensics Plan](https://github.com/Alielkhidir/training-labs/tree/main/incident-response-and-forensics-plan) | NIST IR lifecycle, evidence handling |
+| 5 | [Equifax Breach Case Study](https://github.com/Alielkhidir/training-labs/tree/main/equifax-data-breach-case-study) | Root cause analysis, lessons learned |
 
 ### SOC Operations (planned)
 
@@ -37,7 +37,6 @@ Each lab has its own folder and README. Everything here uses lab environments or
 |---|---|---|
 | Splunk | Searching and alerting on log data | Planned |
 | Microsoft Sentinel | Cloud SIEM queries and incidents | Planned |
-| Sysmon | Endpoint telemetry and event analysis | Planned |
 | Threat Hunting | Hypothesis-driven hunts through logs | Planned |
 | Phishing Analysis | Investigating suspicious emails | Planned |
 
