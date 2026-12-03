@@ -1,5 +1,4 @@
 [← Back](https://github.com/Alielkhidir/training-labs)  
-<a href="readme.md"><img src="../badges/back-to-ir-plan.png" alt="Back to the Incident Response and Forensics Plan" height="30"></a>
 
 # Sample Incident Report: Spear-Phishing and Email Server Compromise
 
